@@ -54,5 +54,10 @@ python -m ragflow_enriched.cli --env-file .env search "retrieval architecture" -
 
 > **交给 AI 自动接入你的 RAGFlow 知识库？** 直接复制 [PROMPTS_FOR_AI.md](./PROMPTS_FOR_AI.md)。
 
+## ⭐ 支持与交流
+
+如果这个工具帮你省下了时间，欢迎顺手点一下右上角的 **⭐ Star** 收藏防走丢，也让更多有需要的朋友看到！  
+遇到问题或有改进想法，欢迎直接提 [Issue](https://github.com/diaomaonoble/ragflow-enriched-retrieval/issues) 或 PR。
+
 ## License
 MIT

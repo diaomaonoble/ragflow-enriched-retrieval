@@ -38,3 +38,7 @@
 2. 为每篇文档提取可读标题（非乱码文件名）、真实作者和真实年份，调用 `upload_clean_document(...)` 按「上传干净正文 → PUT meta_fields → 触发解析」三步入库。
 3. 入库完成后抽检 3 条查询，核对返回的 `[Title | Author Year]` 引用是否与原文档完全一致。
 ```
+
+---
+
+> ⭐ **跑通后觉得好用？** 欢迎顺手给仓库 [diaomaonoble/ragflow-enriched-retrieval](https://github.com/diaomaonoble/ragflow-enriched-retrieval) 点个右上角 **Star** 收藏防走丢，后续发新版也能第一时间找到！
